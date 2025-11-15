@@ -1,0 +1,211 @@
+#side-image{
+    margin-top: 0%;
+    margin-left: -70%;
+}
+
+#side-image{
+    width: 176.2%;
+    height: 100%;
+}
+
+.parent-div{
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#profile-pic{
+    position: absolute;
+    top: 10%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+}
+
+#credflow-text{
+    position: absolute;
+    top: 21%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#fullname{
+    position: absolute;
+    color: white;
+    top: 28%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    font-size: 1.1em;
+}
+
+#email{
+    position: absolute;
+    top: 31.7%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+#phone{
+    position: absolute;
+    top: 35%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+.side-menu{
+    position: absolute;
+    left: -20%;
+    transform: translate(0%, 10%);
+    font-size: 1.05em;
+    /* color: white; */
+}
+
+.menu-1{
+    top: 42%;
+    color: grey;
+}
+.menu-2{
+    top: 48%;
+    color: grey;
+}
+.menu-3{
+    top: 54%;
+    color: grey;
+}
+.menu-4{
+    top: 60%;
+    color: grey;
+}
+
+.menu-5{
+    top: 70%;
+    color: white;
+}
+.menu-6{
+    top: 76%;
+    color: grey;
+}
+.menu-7{
+    top: 82%;
+    color: grey;
+}
+.menu-8{
+    top: 88%;
+    color: grey;
+}
+
+#version-no{
+    position: absolute;
+    top: 92%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#copyright-text{
+    position: absolute;
+    top: 96%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+
+
+
+#faqs-title{
+    margin-top: 8%;
+}
+
+
+/* collapsable text css */
+
+.container-fluid{
+    position: absolute;
+    max-width: 110%;
+    max-height: 80%;
+    overflow: auto;
+}
+
+#collapse{
+    width: 115%;
+    margin-top: 4%;
+    /* border: 1px solid red; */
+    height: 80%;
+}
+
+.collapsible {
+    /* background-color: #f0f0f0f0; */
+    color: #23374D;
+    font-weight: bold;
+    /* background-color: #23374D; */
+    background-color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 16px;
+    margin-top: 2%;
+    box-shadow: 1px 2px 3px grey;
+    /* border: 1px solid grey; */
+    /* padding-bottom: 1%; */
+    /* border-bottom: 1px solid black; */
+}
+
+.active{
+    color: #23374D;
+    background-color: #f0f0f0;
+}
+
+.collapsible:hover {
+    color: black;
+    background-color: #c0c0c0;
+}
+
+.collapsible:after {
+    /* content: '\002B'; */
+    content: '\2228';
+    /* color: white; */
+    font-weight: bold;
+    float: right;
+    margin-left: 5px;
+}
+  
+.active:after {
+    /* content: "\2212"; */
+    content: "\005E";
+    font-weight: bold;
+}
+  
+.content {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    background-color: #f1f1f1;
+    /* margin-top: 1%; */
+    /* border-top: 1px solid grey; */
+}
+
+ol{
+    margin-top: 1%;
+}
+
+li{
+    margin-top: 1%;
+}
+
+p{
+    padding-bottom: 1%;
+    /* border-bottom: 1px solid grey; */
+}
+
+::-webkit-scrollbar {
+    display: none;
+}

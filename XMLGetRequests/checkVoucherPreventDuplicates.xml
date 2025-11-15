@@ -1,0 +1,57 @@
+<ENVELOPE>
+    <HEADER>
+        <VERSION>1</VERSION>
+        <TALLYREQUEST>Export</TALLYREQUEST>
+        <TYPE>Data</TYPE>
+        <ID>Check Prevent Duplicates</ID>
+    </HEADER>
+    <BODY>
+        <DESC>
+            <STATICVARIABLES>
+                <SVEXPORTFORMAT>$$SysName:XML</SVEXPORTFORMAT>
+            </STATICVARIABLES>
+            <TDL>  <TDLMESSAGE>
+                <REPORT NAME="Check Prevent Duplicates" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <FORMS>Check Prevent Duplicates</FORMS>
+                </REPORT>
+                <FORM NAME="Check Prevent Duplicates" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <TOPPARTS>Check Prevent Duplicates</TOPPARTS>
+                </FORM>
+                <PART NAME="Check Prevent Duplicates" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <TOPLINES>Check Prevent Duplicates</TOPLINES>
+                    <REPEAT>Check Prevent Duplicates : loopCheckPreventDuplicates</REPEAT>
+                    <SCROLLED>Vertical</SCROLLED>
+                </PART>
+                <LINE NAME="Check Prevent Duplicates" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <LEFTFIELDS>Cname, Answer</LEFTFIELDS>
+                    <XMLTAG>&quot;PREVENTDUPLICATES&quot;</XMLTAG>
+                </LINE>
+                <FIELD NAME="CName" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <XMLTAG>&quot;Cname&quot;</XMLTAG>
+                    <SET>$Cname</SET>
+                </FIELD>
+                <FIELD NAME="Answer" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <XMLTAG>&quot;ANSWER&quot;</XMLTAG>
+                    <SET>$Answer</SET>
+                </FIELD>
+                <COLLECTION NAME="loopCheckPreventDuplicates" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <COLLECTIONS>datacoll:CredFlow_loadedCompaniescoll</COLLECTIONS>
+                </COLLECTION>
+                <COLLECTION NAME="CredFlow_loadedCompaniescoll" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <TYPE>Company</TYPE>
+                    <NATIVEMETHOD>Name</NATIVEMETHOD>
+                    CompanyNameFilter
+                </COLLECTION>
+                <COLLECTION NAME="datacoll" ISMODIFY="No" ISFIXED="No" ISINITIALIZE="No" ISOPTION="No" ISINTERNAL="No">
+                    <TYPE>vouchertype</TYPE>
+                    <METHOD>Answer:$preventduplicates</METHOD>
+                    <METHOD>Cname:$$LoopCollObj:$name</METHOD>
+                    <FILTERS>namefilter</FILTERS>
+                </COLLECTION>
+                CompanyNameFilterFormula
+                <SYSTEM TYPE="Formulae" NAME="namefilter" ISMODIFY="Yes" ISFIXED="No" ISINTERNAL="No">$$ExactMatch:($$String:$name):&quot;Receipt&quot;   </SYSTEM>
+            </TDLMESSAGE>
+            </TDL>
+        </DESC>
+    </BODY>
+</ENVELOPE>

@@ -1,0 +1,177 @@
+#side-image{
+    margin-top: 0%;
+    margin-left: -70%;
+}
+
+#side-image{
+    width: 176.2%;
+    height: 100%;
+}
+
+.parent-div{
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#profile-pic{
+    position: absolute;
+    top: 10%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+}
+
+#credflow-text{
+    position: absolute;
+    top: 21%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#fullname{
+    position: absolute;
+    color: white;
+    top: 28%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    font-size: 1.1em;
+}
+
+#email{
+    position: absolute;
+    top: 31.7%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+#phone{
+    position: absolute;
+    top: 35%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+.side-menu{
+    position: absolute;
+    left: -20%;
+    transform: translate(0%, 10%);
+    font-size: 1.05em;
+    /* color: white; */
+}
+
+.menu-1{
+    top: 42%;
+    color: grey;
+}
+.menu-2{
+    top: 48%;
+    color: grey;
+}
+.menu-3{
+    top: 54%;
+    color: white;
+}
+.menu-4{
+    top: 60%;
+    color: grey;
+}
+
+.menu-5{
+    top: 70%;
+    color: grey;
+}
+.menu-6{
+    top: 76%;
+    color: grey;
+}
+.menu-7{
+    top: 82%;
+    color: grey;
+}
+.menu-8{
+    top: 88%;
+    color: grey;
+}
+
+#version-no{
+    position: absolute;
+    top: 92%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#copyright-text{
+    position: absolute;
+    top: 96%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+
+
+/* right column css starts here */
+
+
+#display-pic{
+    margin-top: 15%;
+    margin-left: 45%;
+}
+
+#data-div{
+    /* border: 1px solid red; */
+    width: 121%;
+    margin-left: -3%;
+}
+
+.fetched-data{
+    margin-left: 8%;
+    font-size: larger;
+}
+
+#name-field{
+    margin-top: 10%;
+    margin-left: 25%;
+}
+
+.name-line{
+    display: inline;
+}
+
+#email-field{
+    margin-top: 7%;
+    margin-left: 25%;
+}
+
+.email-line{
+    display: inline;
+}
+
+#email-data{
+    padding-left: 1.5%;
+}
+
+
+#phone-field{
+    margin-top: 7%;
+    margin-left: 25%;
+}
+
+.phone-line{
+    display: inline;
+}
+
+#phone-data{
+    margin-left: 8%;
+}
+
+#change-profile{
+    margin-top: 15%;
+    margin-left: 38%;
+}

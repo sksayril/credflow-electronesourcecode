@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>CredFlow (Settings)</title>
+    <link rel="stylesheet" href="..\node_modules\bootstrap\dist\css\bootstrap.css" />
+    <link rel="stylesheet" href="..\css\settings_custom.css" />
+    <link href="..\node_modules\font-awesome\css\font-awesome.css" rel="stylesheet" />
+</head>
+
+<body style="overflow: hidden;">
+    <div class="container-fluid" style="z-index: 2;position: absolute;" id="notification-container"></div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3 col-lg-3 col-sm-3 parent-div text-center">
+                <img id="side-image" src="..\assets\sidebar_bg.png" alt="side-bar" />
+                <img id="profile-pic" src="..\icons\trayIcon.png" alt="side-bar" style="max-width: 63%;height:auto;" />
+                <h5 id="fullname"></h5>
+                <p id="email"></p>
+                <p id="phone"></p>
+
+                <a href="./myCompanies.html">
+                    <h5 class="side-menu menu-1">My Companies</h5>
+                </a>
+                <a href="./addCompany.html">
+                    <h5 class="side-menu menu-2">Add Company</h5>
+                </a>
+
+                <a href="./settings.html">
+                    <h5 class="side-menu menu-3" style="color: white !important;">Settings</h5>
+                </a>
+
+                <a href="./login.html" id="logout">
+                    <h5 class="side-menu menu-4" style="color:grey !important;">Logout</h5>
+                </a>
+                <small>
+					<p id="version-no"></p>
+				</small>
+				<small>
+					<p id="copyright-text"></p>
+				</small>
+            </div>
+            
+            <div class="col-md-9 col-lg-9 col-sm-9" style="overflow-y: scroll;margin-top:5%; height: 90vh;">
+
+                <form class="form-horizontal" style="padding-left:9%;" id="ip-port-form">
+
+
+                    <div id="busySetup">
+                        <div class="form-group justify-content-around inputBox">
+                            <label class="control-label col-sm-4 inputLebel" for="busy-busyPath">Busy Path :</label>
+                            <div class="col-sm-6">
+                                <input type="text" class="form-control inputStyle" id="busy-busyPath"
+                                    placeholder="Enter Busy Path..." required>
+                            </div>
+                        </div>
+                        <div class="form-group justify-content-around inputBox">
+                            <label class="control-label col-sm-4 inputLebel" for="busy-appVersion">Busy App Version:</label>
+                            <div class="col-sm-6">
+                                <select class="form-control inputStyle" id="busy-appVersion" required>
+                                    <option value="21">21</option>
+                                    <option value="18">18</option>
+                                    <option value="17">17</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group justify-content-around inputBox">
+                            <label class="control-label col-sm-4 inputLebel" for="busy-databaseType">Database Type
+                                :</label>
+                            <div class="col-sm-6">
+                                <select class="form-control inputStyle" id="busy-databaseType"
+                                    placeholder="Enter Database Path..." required>
+                                    <option value="msAccess">MS Access</option>
+                                    <option value="msSql">MS SQL</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div id="sql-options">
+                            <div class="form-group justify-content-around inputBox">
+                                <label class="control-label col-sm-4 inputLebel" for="sql-server">Server :</label>
+                                <div class="col-sm-6">
+                                    <input type="text" class="form-control inputStyle" id="sql-server"
+                                        placeholder="Enter SQL server address..." required>
+                                </div>
+                            </div>
+                            <div class="form-group justify-content-around inputBox">
+                                <label class="control-label col-sm-4 inputLebel" for="sql-username">Username :</label>
+                                <div class="col-sm-6">
+                                    <input type="text" class="form-control inputStyle" id="sql-username"
+                                        placeholder="Enter SQL username..." required>
+                                </div>
+                            </div>
+                            <div class="form-group justify-content-around inputBox">
+                                <label class="control-label col-sm-4 inputLebel" for="sql-password">Password :</label>
+                                <div class="col-sm-6">
+                                    <input type="text" class="form-control inputStyle" id="sql-password"
+                                        placeholder="Enter SQL password..." required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group justify-content-around inputBox" id="msAccessOptions">
+                            <label class="control-label col-sm-4 inputLebel" for="busy-databasePath">Database Path
+                                :</label>
+                            <div class="col-sm-6">
+                                <input type="text" class="form-control inputStyle" id="busy-databasePath"
+                                    placeholder="Enter Database Path..." required>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+
+                    <div class="form-group justify-content-around inputBox mt-4">
+                        <label class="control-label col-sm-4  inputLebel" for="syncType">Sync Type :</label>
+                        <div class="col-sm-6">
+                            <div class="radio-toggle" id="syncType">
+                                <input type="radio" name="syncType" id="automatedSync" value="auto" />
+                                <label class="btn btn-outline-dark radioStyle" for="automatedSync"> Automated
+                                    Sync</label>
+                                <input type="radio" name="syncType" value="manual" id="manualSync" />
+                                <label class="btn btn-outline-dark radioStyle" for="manualSync"> Manual Sync</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group justify-content-around inputBox">
+                        <label class="control-label col-sm-4 inputLebel" for="custom-sync-freq">Sync Frequency :</label>
+                        <div class="col-sm-6">
+                            <div class="input-group">
+                                <input type="number" class="form-control inputStyle" id="custom-sync-freq"
+                                    placeholder="Sync Interval" aria-label="Sync Interval"
+                                    aria-describedby="basic-addon2">
+                                <div class="input-group-append">
+                                    <span class="input-group-text inputStyle" id="basic-addon2">Mins</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group justify-content-around inputBox">
+                        <label class="control-label col-sm-4 inputLebel" for="newSyncAlgo">Sync Algo :</label>
+                        <div class="col-sm-6">
+                            <div class="radio-toggle" id="newSyncAlgo">
+                                <input type="radio" name="newSyncAlgo" id="newSyncAlgoTrue" value="true" />
+                                <label class="btn btn-outline-dark radioStyle" for="newSyncAlgoTrue"> New Sync</label>
+                                <input type="radio" name="newSyncAlgo" value="false" id="newSyncAlgoFalse" />
+                                <label class="btn btn-outline-dark radioStyle" for="newSyncAlgoFalse">Old Sync</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group justify-content-around inputBox" id="useThreadDiv">
+                        <label class="control-label col-sm-4 inputLebel" for="useThread">Sync Process :</label>
+                        <div class="col-sm-6">
+                            <div class="radio-toggle" id="useThread">
+                                <input type="radio" name="useThread" id="useThreadTrue" value="true" />
+                                <label class="btn btn-outline-dark radioStyle" for="useThreadTrue">Thread</label>
+                                <input type="radio" name="useThread" value="false" id="useThreadFalse" />
+                                <label class="btn btn-outline-dark radioStyle" for="useThreadFalse">Direct</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group justify-content-around inputBox" id="dbServiceDiv">
+                        <label class="control-label col-sm-4 inputLebel" for="dbService">DB Service :</label>
+                        <div class="col-sm-6">
+                            <div class="radio-toggle" id="dbService">
+                                <input type="radio" name="dbService" id="dbService32" value="32" />
+                                <label class="btn btn-outline-dark radioStyle" for="dbService32">32 bit</label>
+                                <input type="radio" name="dbService" value="64" id="dbService64" />
+                                <label class="btn btn-outline-dark radioStyle" for="dbService64">64 bit</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- <div id="autoImportVouchersDiv" class="form-group justify-content-around inputBox">
+                        <label class="control-label col-sm-4 inputLebel" for="autoImportVouchers">Auto Import Vouchers
+                            :</label>
+                        <div class="col-sm-6">
+                            <div class="radio-toggle" id="autoImportVouchers">
+                                <input type="radio" name="autoImportVouchers" id="autoImportVouchersTrue"
+                                    value="true" />
+                                <label class="btn btn-outline-dark radioStyle" for="autoImportVouchersTrue">
+                                    Enable</label>
+                                <input type="radio" name="autoImportVouchers" value="false"
+                                    id="autoImportVouchersFalse" />
+                                <label class="btn btn-outline-dark radioStyle"
+                                    for="autoImportVouchersFalse">Disable</label>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="form-group" style=" margin-top: 20px;">
+                        <div class="col-sm-12 text-center">
+                            <button type="button" class="btn btn-secondary cancel-btn" id="cancel-button">Reset</button>
+                            <button type="button" class="btn btn-primary save-btn" id="settings-button">Save
+                                Settings</button>
+                        </div>
+                    </div>
+                </form>
+
+
+                <br>
+                <p
+                    style="font-weight:bold;font-size: 18px;margin-top:40px;margin-bottom:20px; text-align: center;font-family: sans-serif;">
+                    <u>Change Company Name</u></p>
+                <!--<br>-->
+
+                <form class="form-horizontal" style="padding-left:9%;">
+
+                    <div class="form-group justify-content-around inputBox">
+                        <label class="control-label col-sm-4 inputLebel" for="selectOrg">Old Name :</label>
+                        <div class="col-sm-8">
+                            <select class="custom-select form-control inputStyle" id="selectOrg" required>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group justify-content-around inputBox">
+                        <div class="col-sm-4">
+                        </div>
+                        <div class="col-sm-8" style="text-align: center;">
+                            <i class="fa fa-exchange fa-2x" style="color:darkgreen;" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group justify-content-around inputBox">
+                        <label class="control-label col-sm-4 inputLebel" for="newOrgName">New Name :</label>
+                        <div class="col-sm-8">
+                            <input type="text" id="newOrgName" class="form-control inputStyle" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-top:2rem;">
+                        <div class="col-sm-12 text-center">
+                            <button type="button" style="padding:6px 20px" class="btn btn-primary btn-save" id="change-company-button">Replace
+                                Name</button>
+                        </div>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+    <script src="..\node_modules\jquery\dist\jquery.min.js" onload="window.$ = window.jQuery = module.exports;">
+    </script>
+    <script src="../js/common.js"></script>
+    <script src="../js/settings.js"></script>
+    <script src="..\node_modules\bootstrap\dist\js\bootstrap.js"></script>
+</body>
+
+</html>

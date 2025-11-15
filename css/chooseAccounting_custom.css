@@ -1,0 +1,221 @@
+:root {
+    /* --form-control-color: #3465FF; */
+    --form-control-color: white;
+
+    --form-control-disabled: #959495;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 22px;
+}
+
+button {
+    color: white;
+    /* background-color: #2196f3; */
+    margin-top: 30px;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    box-shadow: 0px 5px 5px #4f4f4f;
+    background: #24335F;
+    border: 0.5px solid rgba(0, 0, 0, 0.2);
+    /* box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15); */
+    border-radius: 8px;
+}
+.container {
+    display: flex;
+    background-color: white;
+    width: 100%;
+}
+
+.accountingImage {
+    flex: 5;
+}
+
+.pageDetails {
+    flex: 4;
+    width: 100%;
+    text-align: center;
+    display: flex;
+}
+
+.pageDetailsCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 75%;
+    align-self: center;
+}
+
+.softwareSelector {
+}
+
+.selectionButton {
+    color: black;
+    /* box-shadow: 0px 5px 5px #4f4f4f; */
+    border: 0.5px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    padding: 10px;
+    margin: 30px 30px 0 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.selectionButton * {
+    padding: 10px;
+}
+
+.accountinglogo {
+    /* width: 60px; */
+}
+
+#profile-pic {
+    justify-self: center;
+    width: 50%;
+    margin: 0 auto;
+    /* style="max-width: 74%; height: auto" */
+}
+
+#bgimage {
+    height: 100vh;
+    width: 100%;
+}
+
+#note {
+    text-align: left;
+    font-size: 10px;
+    margin: 0 30px ;
+}
+
+.labelcontainer {
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-size: 22px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Hide the browser's default checkbox */
+.labelcontainer input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: #eee;
+}
+
+/* On mouse-over, add a grey background color */
+.labelcontainer:hover input ~ .checkmark {
+    background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+.labelcontainer input:checked ~ .checkmark {
+    background-color: #2196f3;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+    content: '';
+    position: absolute;
+    display: none;
+}
+
+/* Show the checkmark when checked */
+.labelcontainer input:checked ~ .checkmark:after {
+    display: block;
+}
+
+/* Style the checkmark/indicator */
+.labelcontainer .checkmark:after {
+    left: 9px;
+    top: 5px;
+    width: 5px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+
+input[type='checkbox'] {
+    /* Add if not using autoprefixer */
+    -webkit-appearance: none;
+    /* Remove most all native input styles */
+    -moz-appearance: none;
+    appearance: none;
+
+    /* Not removed via appearance */
+    margin: 0;
+    font: inherit;
+    color: currentColor;
+    width: 1.15em;
+    height: 1.15em;
+    border: 1px solid #c4c4c4;
+    border-radius: 2px;
+    transform: translateY(-0.075em);
+    display: grid;
+    place-content: center;
+}
+input[type='checkbox']:checked {
+    background-color: #3465FF;
+}
+input[type='checkbox']::before {
+    content: '';
+    width: 0.65em;
+    height: 0.65em;
+    -webkit-clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    transform: scale(0);
+    transform-origin: bottom left;
+    transition: 120ms transform ease-in-out;
+    box-shadow: inset 1em 1em var(--form-control-color);
+    /* Windows High Contrast Mode */
+    /* background-color: CanvasText; */
+}
+
+input[type='checkbox']:checked::before {
+    transform: scale(1);
+}
+
+input[type='checkbox']:focus {
+    outline: max(2px, 0.15em) solid currentColor;
+    outline-offset: max(2px, 0.15em);
+}
+
+input[type='checkbox']:disabled {
+    --form-control-color: var(--form-control-disabled);
+    color: var(--form-control-disabled);
+    cursor: not-allowed;
+}

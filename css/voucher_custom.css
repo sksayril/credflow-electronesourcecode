@@ -1,0 +1,694 @@
+#side-image{
+    margin-top: 0%;
+    margin-left: -70%;
+}
+
+#title{
+    margin: 6% 0% 0 0;
+    font-weight: bold;
+}
+
+#side-image{
+    width: 176.2%;
+    height: 100%;
+}
+
+.parent-div{
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#profile-pic{
+    position: absolute;
+    top: 14%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+}
+
+#credflow-text{
+    position: absolute;
+    top: 21%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#fullname{
+    position: absolute;
+    color: white;
+    top: 28%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    font-size: 1.1em;
+}
+
+#email{
+    position: absolute;
+    top: 31.7%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+#phone{
+    position: absolute;
+    top: 35%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+.side-menu{
+    position: absolute;
+    left: -20%;
+    transform: translate(0%, 10%);
+    font-size: 1.05em;
+    /* color: white; */
+}
+
+.menu-1{
+    top: 42%;
+    color: grey;
+}
+.menu-2{
+    top: 48%;
+    color: grey;
+}
+.menu-3{
+    top: 54%;
+    color: white;
+}
+.menu-4{
+    top: 60%;
+    color: grey;
+}
+
+.menu-5{
+    top: 66%;
+    color: grey;
+}
+.menu-6{
+    top: 72%;
+    color: grey;
+}
+.menu-7{
+    top: 78%;
+    color: grey;
+}
+.menu-8{
+    top: 84%;
+    color: grey;
+}
+
+#version-no{
+    position: absolute;
+    top: 92%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#copyright-text{
+    position: absolute;
+    top: 96%;
+    left: 24%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+
+
+/* right column css starts here */
+
+
+#current-status{
+    /*margin-top: 2%;*/
+}
+
+#tally-info{
+    margin-top: 2%;
+    margin-left: -2%;
+}
+
+#tally-status{
+    color: goldenrod;
+    font-weight: bold;
+}
+
+#internet-info{
+    margin-top: 2%;
+    float: right;
+    margin-right: -17%;
+}
+
+#internet-status{
+    color: green;
+    /* font-weight: bold; */
+    font-size: 0.55rem;
+    margin-left: -5%;
+}
+
+/* #title{
+    margin: 5% 0% 0 0;
+    font-size: large;
+    font-weight: 500;
+} */
+
+
+.parent-div-table{
+    /*position: relative;*/
+    /*top: 24%;*/
+    /*left: 0;*/
+    /*overflow-y: scroll;*/
+    /*height: 70%;*/
+    /* border: 2px solid red; */
+    width: 110%;
+}
+
+#bg_image{
+    margin-top: 3%;
+    margin-left: 3%;
+    width: 108%;
+    max-height: 100%;;
+}
+
+.container-fluid{
+    /* top: 40%; */
+    margin-left: 35%;
+    margin-top: 25%;
+    width: 110%;
+    /* border: 1px solid red; */
+    top: 10%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+}
+
+#loop-element{
+    /*position: relative;*/
+    /*top: 24.5%;*/
+    /*left: 19%;*/
+    /*transform: translate(-50%, -50%);*/
+}
+
+thead, tbody { display: block; }
+
+tbody {
+    height: 400px;       /* Just for the demo          */
+    overflow-y: scroll;    /* Trigger vertical scroll    */
+    overflow-x: hidden;  /* Hide the horizontal scroll */
+    border: 1px solid grey;
+}
+
+/* .table-row{
+    max-height: 100px;
+} */
+
+tr{
+    /* border: 2px solid green; */
+    max-height: 10px;
+}
+.td34{
+    border: 1px solid grey;
+    border-right: none;
+    border-left: none;
+    /* box-shadow: 1px 2px 3px grey; */
+    width: 100%;
+}
+
+.td1{
+    border: 1px solid grey;
+    border-right: none;
+    /* box-shadow: 1px 2px 3px grey; */
+    width: 100%;
+}
+
+.td2{
+    border: 1px solid grey;
+    border-left: none;
+    /* box-shadow: 1px 2px 3px grey; */
+    /* width: 600px; */
+}
+input[type=checkbox][disabled]{
+    background-color: red;
+  }
+.company-title{
+    /* margin-top: 1%; */
+    font-size: 1em;
+}
+
+.gst-number{
+    /* margin-top: 2%; */
+    font-size: 0.87rem;
+}
+
+.last-sync-date{
+    margin-top: -2%;
+    margin-bottom: 0%;
+    font-size: 1.3rem;
+    font-weight: 500;
+    font-family: Tahoma;
+}
+
+
+.sync-button-req{
+    position: absolute;
+    top: 92%;
+    left: 58%;
+    transform: translate(-50%, -50%);
+    /* border: 2px solid rgb(18, 26, 48); */
+    padding: 2% 2% 1% 2%;
+    border-radius: 14px;
+    background-color: rgb(0, 15, 60);
+    color: #fff;
+}
+
+
+/* Styling Checkbox Starts */
+.checkbox-label {
+    display: block;
+    position: relative;
+    margin: auto;
+    cursor: pointer;
+    font-size: 22px;
+    line-height: 24px;
+    height: 24px;
+    width: 24px;
+    clear: both;
+    /* border: 1px solid red; */
+}
+
+.checkbox-label input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkbox-label .checkbox-custom {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 24px;
+    width: 24px;
+    background-color: transparent;
+    border-radius: 5px;
+    transition: all 0.3s ease-out;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    -ms-transition: all 0.3s ease-out;
+    -o-transition: all 0.3s ease-out;
+    border: 2px solid rgb(18, 26, 48);
+}
+
+
+.checkbox-label .checkbox-custom::after {
+    position: absolute;
+    content: "";
+    left: 12px;
+    top: 12px;
+    height: 0px;
+    width: 0px;
+    border-radius: 5px;
+    /* border: solid #009BFF; */
+    border: solid rgb(18, 26, 48);
+    /* border: 2px solid rgb(18, 26, 48); */
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(0deg) scale(0);
+    -ms-transform: rotate(0deg) scale(0);
+    transform: rotate(0deg) scale(0);
+    opacity:1;
+    transition: all 0.3s ease-out;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    -ms-transition: all 0.3s ease-out;
+    -o-transition: all 0.3s ease-out;
+}
+
+
+.checkbox-label input:checked ~ .checkbox-custom::after {
+    -webkit-transform: rotate(45deg) scale(1);
+    -ms-transform: rotate(45deg) scale(1);
+    transform: rotate(45deg) scale(1);
+    opacity:1;
+    left: 8px;
+    top: 3px;
+    width: 6px;
+    height: 12px;
+    border: 2px solid rgb(18, 26, 48);
+    border: solid rgb(18, 26, 48);
+    border-width: 0 2px 2px 0;
+    background-color: transparent;
+    border-radius: 0;
+}
+
+
+.form-check-input{
+    position: relative;
+    float: right;
+    /* margin-top: 10%; */
+    /* margin-left: 600%; */
+}
+
+.sync-now-1{
+    margin-left: -100%;
+    border-radius: 14px;
+    width: 200%;
+}
+
+.btn-primary, .btn-primary:hover, .btn-primary:active, .btn-primary:visited{
+    /*background-color: rgb(36, 51, 95);*/
+}
+
+.total-ledgers{
+    position: absolute;
+    float: right;
+    /*margin-top: 40%;*/
+    margin-left: -40%;
+    font-size: 0.8rem;
+    width: 250%;
+    /* border: 4px solid orange; */
+}
+
+
+
+
+#selectAll-toggle{
+    position: absolute;
+    top: 81%;
+    left: 6%;
+    /* transform: translate(-50%, -50%); */
+}
+
+#selectAll-text{
+    margin-left: 150%;
+    font-size: 1rem;
+    /* border: 1px solid green; */
+    width:400%;
+}
+
+
+
+#sync-button{
+    position: absolute;
+    top: 92%;
+    left: 58%;
+    transform: translate(-50%, -50%);
+    border: 2px solid rgb(18, 26, 48);
+    padding: 2% 2% 1% 2%;
+}
+
+#sync-link{
+    text-decoration: none;
+}
+
+#sync-text{
+    text-decoration: none;
+    color: rgb(18, 26, 48);
+}
+
+
+
+.scrollbar {
+    background-color: black;
+    float: left;
+    height: 300px;
+    margin-bottom: 25px;
+    margin-left: 22px;
+    margin-top: 40px;
+    width: 65px;
+    overflow-y: scroll;
+}
+
+.force-overflow {
+    min-height: 450px;
+}
+
+#style-1::-webkit-scrollbar {
+    width: 6px;
+    background-color: #F5F5F5;
+}
+
+#style-1::-webkit-scrollbar-thumb {
+    background-color: rgb(18, 26, 48);
+}
+
+#style-1::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+    background-color: #F5F5F5;
+}
+
+table{
+    /* border: 1px solid black; */
+    /*box-shadow: 1px 2px 3px grey;*/
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    width : 110% !important;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+/* modal 1 css custom */
+
+.modal-body{
+    height: 500px;
+}
+
+.modal-dialog{
+    width: 650px;
+    max-width: 200%;
+}
+
+.body-data{
+    margin-top: 10%;
+    margin-left: 10%;
+}
+
+.company-name{
+    margin-top: 11%;
+    /* border: 2px solid green; */
+    /* margin-left: -10%; */
+}
+
+
+
+/* animation bar demo css */
+
+.slider{
+    position:absolute;
+    width: 75%;
+    height: 30%;
+    overflow-x: hidden;
+}
+
+.line{
+    position:absolute;
+    /* opacity: 0.4; */
+    /* background:#4a8df8; */
+    background: #ffffff;
+    width: 100%;
+    height: 20%;
+    border: 2px solid rgb(36, 51, 95);
+}
+
+.subline{
+    position:absolute;
+    /* background:#4a8df8; */
+    background: rgb(36, 51, 95);
+    height: 20%;
+}
+
+.inc{
+    animation: increase 6s infinite;
+}
+
+.dec{
+    animation: decrease 6s 1.50s infinite;
+}
+
+@keyframes increase {
+    from { left: -5%; width: 5%; }
+    to { left: 130%; width: 100%;}
+}
+
+@keyframes decrease {
+    from { left: -80%; width: 80%; }
+    to { left: 110%; width: 10%;}
+}
+
+/* animation css ends here */
+
+
+.status1{
+    margin-top: 16%;
+}
+
+.status2{
+    margin-top: 1%;
+}
+.status3{
+    margin-top: 1%;
+}
+.status4{
+    margin-top: 1%;
+}
+
+#status1text{
+    font-size: small;
+}
+
+#status2text{
+    font-size: small;
+}
+#status3text{
+    font-size: small;
+}
+#status4text{
+    font-size: small;
+}
+
+i{
+    font-size: 11em;
+    color: green;
+}
+
+
+/* modal 2 css custom */
+
+.modal2-text{
+    text-align: center;
+    margin: 18% auto;
+}
+/*
+.success-text{
+    margin-top: 20%;
+    margin-left: 42%;
+}
+
+.text2{
+    margin-top: 5%;
+    margin-left: 38%;
+}
+
+.text3{
+    margin-left: 10%;
+} */
+
+.modal2-p{
+    padding-top: 4%;
+    width: 60%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+.close-button{
+    margin-top: -6%;
+    margin-left: 31.5%;
+}
+
+
+/* loading animation css starts*/
+
+.lds-roller {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 80px;
+    top:47%;
+    left:47%;
+}
+.lds-roller div {
+    animation: lds-roller 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+    transform-origin: 40px 40px;
+}
+.lds-roller div:after {
+    content: " ";
+    display: block;
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: black;
+    margin: -4px 0 0 -4px;
+}
+.lds-roller div:nth-child(1) {
+    animation-delay: -0.036s;
+}
+.lds-roller div:nth-child(1):after {
+    top: 63px;
+    left: 63px;
+}
+.lds-roller div:nth-child(2) {
+    animation-delay: -0.072s;
+}
+.lds-roller div:nth-child(2):after {
+    top: 68px;
+    left: 56px;
+}
+.lds-roller div:nth-child(3) {
+    animation-delay: -0.108s;
+}
+.lds-roller div:nth-child(3):after {
+    top: 71px;
+    left: 48px;
+}
+.lds-roller div:nth-child(4) {
+    animation-delay: -0.144s;
+}
+.lds-roller div:nth-child(4):after {
+    top: 72px;
+    left: 40px;
+}
+.lds-roller div:nth-child(5) {
+    animation-delay: -0.18s;
+}
+.lds-roller div:nth-child(5):after {
+    top: 71px;
+    left: 32px;
+}
+.lds-roller div:nth-child(6) {
+    animation-delay: -0.216s;
+}
+.lds-roller div:nth-child(6):after {
+    top: 68px;
+    left: 24px;
+}
+.lds-roller div:nth-child(7) {
+    animation-delay: -0.252s;
+}
+.lds-roller div:nth-child(7):after {
+    top: 63px;
+    left: 17px;
+}
+.lds-roller div:nth-child(8) {
+    animation-delay: -0.288s;
+}
+.lds-roller div:nth-child(8):after {
+    top: 56px;
+    left: 12px;
+}
+@keyframes lds-roller {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+
+
+/* loading animation css ends */
+.syncVoucherButton:disabled{
+    border: 1px solid #999999;
+    background-color: #cccccc !important;
+    color: #666666 !important;
+}

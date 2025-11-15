@@ -1,0 +1,82 @@
+
+.col2_css{
+    margin: auto;
+    padding: 5% 10% 5% 10%;
+}
+
+img{
+    max-width: 115%;
+}
+
+#bgimage{
+    max-width: 146.5%;
+    margin-left: -33%;
+}
+
+h4{
+    margin-right: 10%;
+    padding-bottom: 15%;
+    float: right;
+}
+
+.inputcss{
+    /* padding-left: -10%; */
+    margin-left: -4%;
+    width: 145%;
+}
+
+input[type="text"], input[type="email"], input[type="password"], textarea{
+    margin-bottom: 6.5%;
+    border-radius: 8px;
+    background-color: #D3D3D3;
+    height: 49px;
+    /* box-shadow: blue; */
+    box-shadow: 2px 3px 2px #ddd;
+}
+
+.form2_css{
+    padding-top: 10%;
+}
+
+input,
+input::-webkit-input-placeholder {
+    font-size: 13px;
+    /* line-height: 3; */
+}
+
+input{
+    height: 200%;
+}
+
+.form-control::-webkit-input-placeholder {
+    color: #000;
+}
+
+.signup-button{
+    padding-top: 15%;
+    margin-left: 25%;
+    /* padding-left: 30%; */
+    /* justify-content: center; */
+    width: 65%;
+}
+
+form{
+    /* border: 1px solid black; */
+    width: 110%;
+}
+
+
+
+.login_link{
+    padding-left: 8%;
+    margin-left: 32%;
+    margin-top: 1%;
+    text-decoration: none;
+    color: #191970;
+}
+
+#login_span{
+    text-decoration: none;
+    color: #191970;
+    padding-left: 9%;
+}

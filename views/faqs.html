@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CredFlow (FAQ)</title>
+    <link
+      rel="stylesheet"
+      href="..\node_modules\bootstrap\dist\css\bootstrap.css"
+    />
+    <link rel="stylesheet" href="..\css\faqs_custom.css" />
+    <link
+      href="..\node_modules\font-awesome\css\font-awesome.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 col-lg-3 col-sm-3 parent-div">
+          <img id="side-image" src="..\assets\sidebar_bg.png" alt="side-bar" />
+          <img
+            id="profile-pic"
+            src="..\assets\profile_demo.png"
+            alt="side-bar"
+          />
+          <h3 id="credflow-text">CredFlow</h3>
+          <h5 id="fullname">Kuldeep Singh</h5>
+          <p id="email">kuldeeps@gmail.com</p>
+          <p id="phone">+91 9876543210</p>
+
+          <a href="./myCompanies.html"
+            ><h5 class="side-menu menu-1">My Companies</h5></a
+          >
+          <a href="./addCompany.html"
+            ><h5 class="side-menu menu-2">Add Company</h5></a
+          >
+          <a href="./profile.html"><h5 class="side-menu menu-3">Profile</h5></a>
+          
+          <a href="./settings.html"
+            ><h5 class="side-menu menu-5">Settings</h5></a
+          >
+
+          <a href="./faqs.html"><h5 class="side-menu menu-6">FAQs</h5></a>
+          <a href="#"><h5 class="side-menu menu-7">Privacy Policy</h5></a>
+          <a href="./login.html" id="logout"
+            ><h5 class="side-menu menu-8">Logout</h5></a
+          >
+
+          <small><p id="version-no">v 1.0</p></small>
+          <small><p id="copyright-text">&#9400; 2019 CredFlow</p></small>
+        </div>
+        <div class="col-md-9 col-lg-9 col-sm-9 col2_css">
+          <div id="faqs-title">
+            <h3><strong>FAQs</strong></h3>
+          </div>
+          <div class="container-fluid" id="collapse">
+            <button class="collapsible">Tally not connected</button>
+            <div class="content">
+              <ol>
+                <li>Check if Tally server is running in Task Manager</li>
+                <li>
+                  Check Tally server is running on localhost and port 9000
+                </li>
+                <li>
+                  If Tally server is running on different port and IP, please
+                  change in settings
+                </li>
+              </ol>
+            </div>
+            <button class="collapsible">Open Section 2</button>
+            <div class="content">
+              <ol>
+                <li>Check if Tally server is running in Task Manager</li>
+                <li>
+                  Check Tally server is running on localhost and port 9000
+                </li>
+                <li>
+                  If Tally server is running on different port and IP, please
+                  change in settings
+                </li>
+              </ol>
+            </div>
+            <button class="collapsible">Open Section 3</button>
+            <div class="content">
+              <ol>
+                <li>Check if Tally server is running in Task Manager</li>
+                <li>
+                  Check Tally server is running on localhost and port 9000
+                </li>
+                <li>
+                  If Tally server is running on different port and IP, please
+                  change in settings
+                </li>
+              </ol>
+            </div>
+            <button class="collapsible">Open Section 3</button>
+            <div class="content">
+              <ol>
+                <li>Check if Tally server is running in Task Manager</li>
+                <li>
+                  Check Tally server is running on localhost and port 9000
+                </li>
+                <li>
+                  If Tally server is running on different port and IP, please
+                  change in settings
+                </li>
+              </ol>
+            </div>
+            <button class="collapsible">Open Section 3</button>
+            <div class="content">
+              <ol>
+                <li>Check if Tally server is running in Task Manager</li>
+                <li>
+                  Check Tally server is running on localhost and port 9000
+                </li>
+                <li>
+                  If Tally server is running on different port and IP, please
+                  change in settings
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="..\node_modules\bootstrap\dist\js\bootstrap.js"></script>
+    <script src="../js/logout.js"></script>
+    <script>
+      var coll = document.getElementsByClassName("collapsible");
+      var i;
+
+      for (i = 0; i < coll.length; i++) {
+        coll[i].addEventListener("click", function() {
+          this.classList.toggle("active");
+          var content = this.nextElementSibling;
+          if (content.style.maxHeight) {
+            content.style.maxHeight = null;
+          } else {
+            content.style.maxHeight = content.scrollHeight + "px";
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

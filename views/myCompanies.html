@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<title>CredFlow (My Companies)</title>
+	<link rel="stylesheet" href="..\node_modules\bootstrap\dist\css\bootstrap.css" />
+	<link rel="stylesheet" href="..\css\myCompanies_custom.css" />
+	<link href="..\node_modules\font-awesome\css\font-awesome.css" rel="stylesheet" />
+</head>
+
+<body>
+	<div class="container-fluid" style="z-index: 2;position: absolute;margin-top: -5%;" id="notification-container">
+	</div>
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3 col-lg-3 col-sm-3 parent-div" style="background-color: #24335f;">
+				<img id="side-image" src="..\assets\sidebar_bg.png" alt="side-bar" />
+				<img id="profile-pic" src="..\icons\trayIcon.png" alt="side-bar" style="max-width: 63%;height:auto;" />
+				<h5 id="fullname"></h5>
+				<p id="email"></p>
+				<p id="phone"></p>
+
+				<a href="./myCompanies.html">
+					<h5 class="side-menu menu-1">My Companies</h5>
+				</a>
+				<a href="./addCompany.html">
+					<h5 class="side-menu menu-2">Add Company</h5>
+				</a>
+
+				<a href="./settings.html">
+					<h5 class="side-menu menu-3">Settings</h5>
+				</a>
+				<a href="./login.html" id="logout">
+					<h5 class="side-menu menu-4">Logout</h5>
+				</a>
+
+				<small>
+					<p id="version-no"></p>
+				</small>
+				<small>
+					<p id="copyright-text"></p>
+				</small>
+			</div>
+			<div class="col-md-9 col-lg-9 col-sm-9 col2_css">
+				<div id="current-status">
+					<p>
+						<span id="accounting-software-info">
+							<span id="accounting-software-logo"></span>
+							<span id="accounting-software-status"></span>
+						</span>
+						<span id="intervalStatus"></span>
+						<span id="internet-info">
+							<img src="..\assets\wifi_icon.png" alt="wifi_icon" />
+							<br />
+							<span id="internet-status"></span>
+						</span>
+					</p>
+				</div>
+
+				<div style="display: flex;">
+					<span>
+						<h5 id="title">Synced Companies</h5>
+					</span>
+					<span style="font-size:22px;margin-top:8px;margin-left: 10px;cursor: pointer;"
+						onclick="window.location.reload();">
+						<i class="fa fa-refresh" aria-hidden="true"></i>
+					</span>
+				</div>
+
+				<div class="row" style="margin-left: 2%;">
+					<div class="parent-div-table" id="list-renderer">
+						<div class="container-fluid" id="loading-container"
+							style="z-index: 0;position:absolute; opacity:0.5;width:110%;display: none;">
+							<div class="lds-roller" style="top:50%;left:50%;">
+								<div></div>
+								<div></div>
+								<div></div>
+								<div></div>
+								<div></div>
+								<div></div>
+								<div></div>
+								<div></div>
+							</div>
+						</div>
+
+					</div>
+					<div style="height:130px;width: 100%;">
+						<label class="checkbox-label" id="selectAll-toggle">
+							<input type="checkbox" onClick="toggle(this)" />
+							<span class="checkbox-custom rectangular"></span>
+							<p id="selectAll-text">Select All</p>
+						</label>
+						<br>
+						<button type="button" id="manual-sync-button" class="btn btn-primary"
+							style="position:absolute;top:90%;left:45%;background-color: rgb(0, 15, 60);border-radius:6px;"
+							onClick="syncSelectedCompanies()">
+							Manually Sync Now
+						</button>
+					</div>
+
+
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+			<div class="modal fade" id="credentialModal" tabindex="-1" role="dialog"
+				aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+				<div class="modal-dialog modal-dialog-centered" role="document" style="max-width:450px">
+					<dev class="modal-content" style="max-height: 305px;">
+						<div class="modal-header" style="border-bottom:none;padding-bottom: 0px;">
+							<h5 style="transform: translate(34%, 0%);">Enter Company Credentials</h5>
+							<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+								  <span aria-hidden="true">&times;</span>
+							</button>
+						</div>
+						<div class="modal-body" style="padding-top:0px">
+							<h6 style="text-align: center;" id="companyCredName"></h6>
+							<div class="" style="margin-top:35px">
+								<input type="hidden" id="companyCredNameInput">
+								<div class="form-group row" style="padding:5px">
+									<label class="control-label col-sm-3 inputLebel" for="busy-username">Username:</label>
+									<div class="col-sm-9">
+										<input type="text" class="form-control inputStyle" id="busy-username" placeholder="" required>
+									</div>
+								</div>
+								<div class="form-group row" style="padding:5px">
+									<label class="control-label col-sm-3 inputLebel" for="busy-password">Password:</label>
+									<div class="col-sm-9">
+										<div class="input-group">
+											<input type="password" class="form-control inputStyle" id="busy-password" placeholder="" required>
+											<div class="input-group-append">
+												<span class="input-group-text inputStyle" style="cursor:pointer" id="busy-icon" onclick="viewPassword('busy')"><i class="fa fa-eye"></i></span>
+											</div>
+										</div>
+									</div>
+								</div>
+								<input type="submit" id="updateCredCompany" class="btn btn-primary" value="Update">
+							</div>
+						</div>
+					</dev>
+				</div>
+			</div>
+
+	<!-- Organization Delete Modal--->
+	<div class="modal" tabindex="-1" id="deleteOrgModalConfirm">
+		<div class="modal-dialog modal-dialog-centered" style="max-width:400px">
+			<div class="modal-content" style="height: auto;">
+				<div class="modal-body text-center" id="deleteOrgModalBodyConfirm" style="height:auto">
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="modal" tabindex="-1" id="deleteOrgModal">
+		<div class="modal-dialog" style="position:absolute;top:30%;width:60%;left:22%;">
+			<div class="modal-content" style="height:115px;">
+				<div class="modal-body text-center" id="deleteOrgModalBody">
+					<!-- here company name and loader will be injected -->
+				</div>
+			</div>
+		</div>
+	</div>
+	<!---  xxxx --->
+
+	<!---- Organization Sync Modal --->
+	<div class="modal" tabindex="-1" id="syncOrgModal">
+		<div class="modal-dialog" id="syncOrgModalDialog" style="position: absolute;top:30%;width: 60%;left:22%;">
+			<div class="modal-content" id="syncOrgModalContent" style="height:150px;">
+				<div class="modal-body text-center" id="syncOrgModalBody">
+					<!-- here company name , status and loader will be injected... -->
+				</div>
+			</div>
+		</div>
+	</div>
+	<!---- xxxxx ---->
+  
+  <div class="modal fade" id="updateModal" style="background-color: #0000009e">
+	<div class="modal-dialog modal-dialog-centered" role="document" style="width:430px;">
+	  <div class="modal-content" style="padding: 30px;text-align:center">
+		<div>
+			<img src="../icons/software.png" >
+		</div>
+		<div style="font-weight: 700; font-size: 24px; margin-top:20px">Update Required</div>
+		<div>This application now has a new version. We advise you to update to a newer version.</div>
+		  <div id="updateDownloadBtn"></div>
+	  </div>
+	</div>
+  </div>
+
+
+	<script src="..\node_modules\jquery\dist\jquery.min.js" onload="window.$ = window.jQuery = module.exports;">
+	</script>
+	<script src="..\node_modules\bootstrap\dist\js\bootstrap.js"></script>
+	<script src="../js/common.js"></script>
+	<script src="../js/myCompanies.js"></script>
+</body>
+
+</html>

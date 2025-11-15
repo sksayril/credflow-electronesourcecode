@@ -1,0 +1,36 @@
+{
+  "name": "credflow-busy",
+  "version": "3.6.3",
+  "description": "Credflow Busy desktop app ",
+  "main": "main.js",
+  "homepage": "./",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/partha-credflow/busyDesktopAppPortLess.git"
+  },
+  "author": "CredFlow",
+  "license": "ISC",
+  "dependencies": {
+    "@credflow/tesseract": "git+ssh://git@gitlab.com-dalmik:credflow/node_modules/tesseract.git#dev",
+    "@sentry/electron": "^2.5.4",
+    "archiver": "^5.3.0",
+    "auto-launch": "^5.0.5",
+    "aws-sdk": "^2.731.0",
+    "axios": "^1.3.2",
+    "axios-https-proxy-fix": "^0.17.1",
+    "bootstrap": "^4.4.1",
+    "dotenv": "^8.2.0",
+    "electron-log": "4.0.0",
+    "electron-updater": "5.3.0",
+    "font-awesome": "^4.7.0",
+    "fs": "0.0.1-security",
+    "jquery": "^3.4.1",
+    "moment-timezone": "^0.5.27",
+    "popper.js": "^1.16.1",
+    "rimraf": "^3.0.2",
+    "socket.io-client": "^2.3.0",
+    "socket.io-stream": "^0.9.1",
+    "uuid": "^3.4.0",
+    "xml2js": "^0.4.23"
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CredFlow (Profile)</title>
+    <link
+      rel="stylesheet"
+      href="..\node_modules\bootstrap\dist\css\bootstrap.css"
+    />
+    <link rel="stylesheet" href="..\css\profile_custom.css" />
+    <link
+      href="..\node_modules\font-awesome\css\font-awesome.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 col-lg-3 col-sm-3 parent-div">
+          <img id="side-image" src="..\assets\sidebar_bg.png" alt="side-bar" />
+          <img
+            id="profile-pic"
+            src="..\assets\profile_demo.png"
+            alt="side-bar"
+          />
+          <h3 id="credflow-text">CredFlow</h3>
+          <h5 id="fullname"></h5>
+          <p id="email"></p>
+          <p id="phone"></p>
+
+          <a href="./myCompanies.html"
+            ><h5 class="side-menu menu-1">My Companies</h5></a
+          >
+          <a href="./addCompany.html"
+            ><h5 class="side-menu menu-2">Add Company</h5></a
+          >
+          <a href="./profile.html"><h5 class="side-menu menu-3">Profile</h5></a>
+
+
+          <a href="./settings.html"
+            ><h5 class="side-menu menu-5">Settings</h5></a
+          >
+
+          <a href="./faqs.html"><h5 class="side-menu menu-6">FAQs</h5></a>
+          <a href="#"><h5 class="side-menu menu-7">Privacy Policy</h5></a>
+          <a href="./login.html" id="logout"
+            ><h5 class="side-menu menu-8">Logout</h5></a
+          >
+
+          <small><p id="version-no">v 1.0</p></small>
+          <small><p id="copyright-text">&#9400; 2019 CredFlow</p></small>
+        </div>
+        <div class="col-md-9 col-lg-9 col-sm-9 col2_css">
+          <div>
+            <img
+              id="display-pic"
+              src="../assets/change-dp-pic.png"
+              alt="Edit Profile Photo"
+            />
+            <div id="data-div">
+              <div id="name-field">
+                <h4 class="name-line"><strong>Name</strong></h4>
+                <h6 class="name-line fetched-data" id="full-name">
+                  Kuldeep Singh
+                </h6>
+              </div>
+              <div id="email-field">
+                <h4 class="email-line"><strong>Email</strong></h4>
+                <h6 class="email-line fetched-data" id="email-data">
+                  kuldeeps@gmail.com
+                </h6>
+              </div>
+              <div id="phone-field">
+                <h4 class="phone-line"><strong>Phone</strong></h4>
+                <h6 class="phone-line fetched-data" id="phone-data">
+                  +91 9876543210
+                </h6>
+              </div>
+            </div>
+            <div id="change-profile">
+              <a href="./editProfile.html"
+                ><img
+                  src="..\assets\change-details-button.png"
+                  alt="Edit Profile"
+              /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="..\node_modules\jquery\dist\jquery.min.js"
+      onload="window.$ = window.jQuery = module.exports;"
+    ></script>
+    <script src="..\node_modules\bootstrap\dist\js\bootstrap.js"></script>
+    <script src="../js/profile.js"></script>
+  </body>
+</html>

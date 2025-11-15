@@ -1,0 +1,60 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CredFlow (Choose Accounting software)</title>
+        <link rel="stylesheet" href="..\css\chooseAccounting_custom.css" />
+        <link href="..\node_modules\font-awesome\css\font-awesome.css" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;1,400&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <div class="container">
+            <div class="accountingImage">
+                <img id="bgimage" src="..\assets\login_bg.png" alt="login_bg" />
+            </div>
+
+            <div class="pageDetails">
+                <div class="pageDetailsCenter">
+                    <img id="profile-pic" src="..\icons\trayIcon.png" alt="side-bar" />
+                    <p>Select your accounting software</p>
+                    <div class="softwareSelector">
+                        <div class="selectionButton">
+                            <input
+                                class="chb"
+                                type="checkbox"
+                                id="tallyButton"
+                                name="tallyButton"
+                                value="Bike"
+                            />
+                            <img class="accountinglogo" src="../assets/tally_logo2 (1).png" alt="tally logo" />
+                            <label for="tallyButton"> Tally accounting software</label>
+                        </div>
+                        <div class="selectionButton">
+                            <input
+                                class="chb"
+                                type="checkbox"
+                                id="busyButton"
+                                name="busyButton"
+                                value="Bike"
+                            />
+                            <img class="accountinglogo" src="../assets/image 3.png" alt="busy logo" />
+                            <label for="busyButton"> Busy accounting software</label>
+                        </div>
+                        <button id="submit">Done</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script
+            src="..\node_modules\jquery\dist\jquery.min.js"
+            onload="window.$ = window.jQuery = module.exports;"
+        ></script>
+        <script src="../js/chooseAccounting.js"></script>
+    </body>
+</html>

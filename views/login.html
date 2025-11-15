@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>CredFlow (Login)</title>
+    <link
+            rel="stylesheet"
+            href="..\node_modules\bootstrap\dist\css\bootstrap.css"
+    />
+    <link rel="stylesheet" href="..\css\login-custom.css" />
+    <link
+            href="..\node_modules\font-awesome\css\font-awesome.css"
+            rel="stylesheet"
+    />
+</head>
+<body id="body">
+<div class ="container-fluid" id="loading-container" style="z-index: 1;position:absolute;background-color: grey; opacity:0.5;height:100%;width:100%;display: none;">
+    <div class="lds-roller"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+</div>
+<div class="container-fluid" style="z-index: 2;position: absolute;" id="notification-container"></div>
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 col-lg-6 col-sm-6">
+            <img id="bgimage" src="..\assets\login_bg.png" alt="login_bg" />
+        </div>
+        <div class="col-md-6 col-lg-6 col-sm-6">
+            <div class="row col2-row1">
+                <div class="row">
+                    <img src="..\assets\credflow_logos.png" alt="credflow_logo" />
+                </div>
+            </div>
+            <div class="row col2-row2">
+                <form id="login-form">
+                    <div class="form-group inputcss">
+                        <input
+                                type="email"
+                                class="form-control"
+                                id="abcdef"
+                                name="email"
+                                aria-describedby="emailHelp"
+                                placeholder="&#xF003;    Email"
+                                style="font-family:Arial, FontAwesome"
+                        />
+                    </div>
+                    <div class="form-group inputcss input-group">
+                        <input
+                                type="password"
+                                class="form-control"
+                                id="exampleInputPassword1"
+                                name="password"
+                                placeholder="&#xF023;     Password"
+                                style="font-family:Arial, FontAwesome"
+                        />
+                    </div>
+
+                    <div class="login-button">
+
+                        <button id="login-button" style="width:80px;background-color: #24335f;border-color: #24335f;color: white;border-radius: 3px;">
+                            Login
+                        </button>
+                        <button id="signup-button" style="width: 80px;background-color: #24335f;border-color: #24335f;color: white;border-radius: 3px;" onclick="window.openSignUpUrl();">
+                            Signup
+                        </button>
+                    </div>
+                    <p style="margin-top:20%;
+                        font-size: small;
+                        font-family: sans-serif;
+                        margin-left: 18%;
+                ">Logged In Somewhere Else - Click <span style="color:red;cursor: pointer;" onclick="window.openAuthPopUp();">Here</span></p>
+                </form>
+            </div>
+
+
+            <!--- Modal 2 (authentication) -->
+            <div class="modal fade" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true" id="authModal">
+                <div class="modal-dialog" role="document" style="width:100%;height:auto;">
+                    <div class="modal-content" style="background-color: white;height:300px;align-items: center">
+                        <div class="modal-body" style="text-align: center;width:75%;">
+                            <form style="width:100%;padding-left:inherit;" id="auth-form">
+                            <input type="email" class="form-control" required placeholder="Email Id" id="authenticate_emailId" style="height:40px;margin-top: 15%;"/>
+                            <input type="password" class="form-control" required placeholder="password" id="authenticate_password" style="height: 40px;"/>
+                            <p>
+                                <button type="submit" style="width:100px;font-size: 0.9rem;background-color: #24335f;border-color: #24335f;color:white;border-radius: 6px;">Authenticate</button>
+                                <button type="button" style="width:100px;font-size: 0.9rem;background-color: #24335f;border-color: #24335f;color:white;border-radius: 6px;" onclick="window.closeAuthPopUp();">Close</button>
+                            </p>
+                            </form>
+                        </div>
+                        <div class="alert alert-danger" role="alert" id="authAlert" style="display: none;padding-left: 5px;padding-right:5px;padding-top:0px;padding-bottom:0px;font-size:0.9rem;">
+                        </div>
+                        <div class="alert alert-success" role="alert" id="authSucAlert" style="display: none;padding-left: 5px;padding-right:5px;padding-top:0px;padding-bottom:0px;font-size:0.9rem;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 (loading)-->
+            <div
+                    class="modal fade"
+                    id="exampleModalCenter"
+                    tabindex="-1"
+                    role="dialog"
+                    aria-labelledby="exampleModalCenterTitle"
+                    aria-hidden="true"
+            >
+                <div class="modal-dialog modal-dialog-centered" role="document">
+                    <div class="modal-content">
+                        <div class="modal-body">
+                            <div class="lds-roller">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- modal end -->
+
+
+        </div>
+    </div>
+</div>
+<script
+        src="..\node_modules\jquery\dist\jquery.min.js"
+        onload="window.$ = window.jQuery = module.exports;"
+></script>
+<script src="..\node_modules\bootstrap\dist\js\bootstrap.js"></script>
+<script src="../js/login.js"></script>
+
+</body>
+</html>

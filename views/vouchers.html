@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>CredFlow (Vouchers)</title>
+        <link
+                rel="stylesheet"
+                href="..\node_modules\bootstrap\dist\css\bootstrap.css"
+        />
+        <link rel="stylesheet" href="..\css\voucher_custom.css" />
+        <link
+                href="..\node_modules\font-awesome\css\font-awesome.css"
+                rel="stylesheet"
+        />
+
+    </head>
+    <body>
+        <div class ="container-fluid" id="loading-container" style="z-index: 1;position:absolute;background-color: grey; opacity:0.5;height:115%;width:110%;display: none;">
+            <div class="lds-roller" style="top:50%;left:50%;"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        </div>
+        <div class="container-fluid" style="z-index: 2;position: absolute;margin-top: -5%;" id="notification-container"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-lg-3 col-sm-3 parent-div" style="background-color: #24335f;">
+                    <img id="side-image" src="..\assets\sidebar_bg.png" alt="side-bar" />
+                    <img id="profile-pic" src="..\icons\trayIcon.png" alt="side-bar" style="max-width: 63%;height:auto;" />
+                    <!--<h3 id="credflow-text">CredFlow</h3>-->
+                    <h5 id="fullname"></h5>
+                    <p id="email"></p>
+                    <p id="phone"></p>
+
+                    <a href="./myCompanies.html"
+                    ><h5 class="side-menu menu-1">My Companies</h5></a
+                    >
+                    <a href="./addCompany.html"
+                    ><h5 class="side-menu menu-2">Add Company</h5></a
+                    >
+
+                    <a href="./vouchers.html">
+                        <h5 class="side-menu menu-3">Vouchers</h5>
+                    </a>
+
+                    <a href="./settings.html"
+                    ><h5 class="side-menu menu-4">Settings</h5></a>
+                    
+                    <a href="./login.html" id="logout"
+                    ><h5 class="side-menu menu-5">Logout</h5></a
+                    >
+
+                    <small><p id="version-no"></p></small>
+                    <small><p id="copyright-text"></p></small>
+                </div>
+                <div class="col-md-9 col-lg-9 col-sm-9 col2_css">
+                    <div id="current-status">
+                        <p style="margin-bottom: 0;">
+                            <span id="accounting-software-info">
+                                <span id="accounting-software-logo"></span>
+                                <!-- <img src="..\assets\tally_logo.png" alt="tally_logo" /> -->
+                                <span id="accounting-software-status"></span>
+                              </span>
+                              <span id="intervalStatus"></span>
+                            <span id="internet-info">
+                                <img src="..\assets\wifi_icon.png" alt="wifi_icon" />
+                                <br />
+                                <span id="internet-status"></span>
+                          </span>
+                        </p>
+                    </div>
+
+                    <div style="display: flex;">
+                        <span><h5 id="title">Created Vouchers</h5></span>
+                        <span style="font-size:22px;margin-top:8px;margin-left: 10px;cursor: pointer;" onclick="window.location.reload();">
+                            <i class="fa fa-refresh" aria-hidden="true"></i>
+                        </span>
+                    </div>
+
+                    <div class="row" style="margin-bottom: 1%;" id="companySelection">
+                        <div class="col-6">
+                            <select class="custom-select form-control" style="font-size:0.8rem;height:90%;" id="selectOrg">
+                            </select>
+                        </div>
+                        <div class="col-6">
+                            <input type="text" style="font-size: 0.8rem;height: 90%;" class="form-control" placeholder="Search By Ledger" id="ledgerSearch">
+                        </div>
+                    </div>
+
+                    <div class="row" style="margin-left : 0%;" id="vouchersDisplay">
+                        <div class="parent-div-table" id="list-renderer">
+
+                            <ul class="nav nav-tabs" id="myTab" role="tablist" style="font-size: 0.8rem;">
+                                <li class="nav-item">
+                                    <a class="nav-link active" id="pending-tab" data-toggle="tab" href="#pending" role="tab" aria-controls="pending"
+                                       aria-selected="true">Pending</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" id="done-tab" data-toggle="tab" href="#done" role="tab" aria-controls="done"
+                                       aria-selected="false">Done</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" id="error-tab" data-toggle="tab" href="#error" role="tab" aria-controls="error"
+                                       aria-selected="false">Failed</a>
+                                </li>
+                            </ul>
+                            <div class="tab-content" id="myTabContent">
+                                <div class="tab-pane fade show active" id="pending" role="tabpanel" aria-labelledby="pending-tab">
+                                </div>
+                                <div class="tab-pane fade" id="done" role="tabpanel" aria-labelledby="done-tab">
+                                </div>
+                                <div class="tab-pane fade" id="error" role="tabpanel" aria-labelledby="error-tab">
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div  id="vouchersDisplayVisible"></div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!--- Voucher Sync Modal --->
+        <div class="modal" tabindex="-1" id="voucherSyncModal">
+            <div class="modal-dialog" style="position:absolute;top:30%;width:60%;left:22%;">
+                <div class="modal-content" style="height:200px;">
+                    <div class="modal-body text-center" id="voucherSyncModalBody">
+                        <!-- here voucher and loader will be injected -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!----- xxxxxxx -------->
+
+        <script src="..\node_modules\jquery\dist\jquery.min.js" onload="window.$ = window.jQuery = module.exports;"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+        <script src="..\node_modules\bootstrap\dist\js\bootstrap.js"></script>
+        <script src="../js/common.js"></script>
+        <script src="../js/vouchers.js"></script>
+    </body>
+</html>

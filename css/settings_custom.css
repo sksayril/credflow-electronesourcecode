@@ -1,0 +1,371 @@
+
+#side-image{
+    width: 176.2%;
+    height: 100%;
+    margin-top: 0;
+    margin-left: -50%;
+}
+
+.parent-div{
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#profile-pic{
+    position: absolute;
+    top: 11.5%;
+    left: 58%;
+    transform: translate(-50%, -50%);
+}
+
+#credflow-text{
+    position: absolute;
+    top: 16%;
+    left: 56%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#fullname{
+    position: absolute;
+    color: white;
+    top: 23.5%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+    font-size: 1em;
+}
+
+#email{
+    position: absolute;
+    top: 26%;
+    left: 56%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+#phone{
+    position: absolute;
+    top: 28.5%;
+    left: 52%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 0.95em;
+}
+
+.side-menu{
+    position: absolute;
+    left: 25%;
+    transform: translate(0%, 10%);
+    font-size: 1.05em;
+    /* color: white; */
+}
+
+.menu-1{
+    top: 32%;
+    color: grey;
+}
+.menu-2{
+    top: 36.5%;
+    color: grey;
+}
+.menu-3{
+    top: 41%;
+    color: grey;
+}
+.menu-4{
+    top: 45%;
+    color: grey;
+}
+
+.menu-5{
+    top: 49%;
+    color: white;
+}
+.menu-6{
+    top: 53%;
+    color: grey;
+}
+.menu-7{
+    top: 83%;
+    color: grey;
+}
+
+#version-no{
+    position: absolute;
+    top: 68%;
+    left: 59%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+#copyright-text{
+    position: absolute;
+    top: 71%;
+    left: 51%;
+    transform: translate(-36%, -50%);
+    color: white;
+}
+
+
+
+#main-title{
+    /*margin-top: 20%;*/
+    /*margin-left: 5%;*/
+}
+
+#ip-port-form{
+    /*margin-top: 15%;*/
+    /*margin-left: 5%;*/
+}
+
+/*.form-group{*/
+    /*margin-left: 10%;*/
+/*}*/
+
+.input-title{
+    color: rgb(18, 26, 48);
+    font-weight: bolder;
+    font-size: 1.4rem;
+    margin-left: -5%;
+}
+
+#custom-ip{
+    /*margin-left: 10%;*/
+    /* margin-right: 10%; */
+    /*width: 400px;*/
+}
+
+#custom-port{
+    /*margin-left: 5%;*/
+    /*width: 375px;*/
+}
+
+/*.form-control{*/
+    /*margin-left: 10%;*/
+/*}*/
+
+/*.change-button{*/
+    /*!* color: rgb(18, 26, 48); *!*/
+    /*font-weight: bolder;*/
+    /*font-size: 1.1rem;*/
+    /*margin-top: 5%;*/
+    /*!*margin-left: 45%;*!*/
+/*}*/
+
+a:hover{
+    color: #000; /*the color you want*/
+}
+
+
+.btn-primary, .btn-primary:hover, .btn-primary:active, .btn-primary:visited {
+    background-color: rgb(13, 54, 123) !important;
+    border-radius: 6px !important;
+}
+
+
+/* loading animation css starts*/
+
+.lds-roller {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 80px;
+    top:47%;
+    left:47%;
+}
+.lds-roller div {
+    animation: lds-roller 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+    transform-origin: 40px 40px;
+}
+.lds-roller div:after {
+    content: " ";
+    display: block;
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: black;
+    margin: -4px 0 0 -4px;
+}
+.lds-roller div:nth-child(1) {
+    animation-delay: -0.036s;
+}
+.lds-roller div:nth-child(1):after {
+    top: 63px;
+    left: 63px;
+}
+.lds-roller div:nth-child(2) {
+    animation-delay: -0.072s;
+}
+.lds-roller div:nth-child(2):after {
+    top: 68px;
+    left: 56px;
+}
+.lds-roller div:nth-child(3) {
+    animation-delay: -0.108s;
+}
+.lds-roller div:nth-child(3):after {
+    top: 71px;
+    left: 48px;
+}
+.lds-roller div:nth-child(4) {
+    animation-delay: -0.144s;
+}
+.lds-roller div:nth-child(4):after {
+    top: 72px;
+    left: 40px;
+}
+.lds-roller div:nth-child(5) {
+    animation-delay: -0.18s;
+}
+.lds-roller div:nth-child(5):after {
+    top: 71px;
+    left: 32px;
+}
+.lds-roller div:nth-child(6) {
+    animation-delay: -0.216s;
+}
+.lds-roller div:nth-child(6):after {
+    top: 68px;
+    left: 24px;
+}
+.lds-roller div:nth-child(7) {
+    animation-delay: -0.252s;
+}
+.lds-roller div:nth-child(7):after {
+    top: 63px;
+    left: 17px;
+}
+.lds-roller div:nth-child(8) {
+    animation-delay: -0.288s;
+}
+.lds-roller div:nth-child(8):after {
+    top: 56px;
+    left: 12px;
+}
+@keyframes lds-roller {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+/* loading animation css ends */
+
+/**
+ * Switch Styles
+ */
+/* Variables */
+/* Switch Container */
+.switch {
+    position: relative;
+    display: inline-block;
+}
+/* Hide the checkbox input (only needed for `:checked` property) */
+.switch-input {
+    display: none;
+}
+/* Switch */
+.switch-label {
+    display: block;
+    width: 48px;
+    height: 24px;
+    text-indent: -150%;
+    clip: rect(0 0 0 0);
+    color: transparent;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    /* Switch Rail & Knob */
+    /* Switch Rail */
+    /* Switch Knob */
+}
+.switch-label:before,
+.switch-label:after {
+    content: "";
+    display: block;
+    position: absolute;
+    cursor: pointer;
+}
+.switch-label:before {
+    width: 100%;
+    height: 100%;
+    background-color: #dedede;
+    border-radius: 9999em;
+    -webkit-transition: background-color 0.25s ease;
+    transition: background-color 0.25s ease;
+}
+.switch-label:after {
+    top: 0;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #fff;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.45);
+    -webkit-transition: left 0.25s ease;
+    transition: left 0.25s ease;
+}
+/* When input is checked */
+.switch-input:checked + .switch-label {
+    /* Switch Rail */
+    /* Switch Knob */
+}
+.switch-input:checked + .switch-label:before {
+    background-color: rebeccapurple;
+}
+.switch-input:checked + .switch-label:after {
+    left: 24px;
+}
+
+.inputBox{
+    display: flex;font-size:0.9rem;margin-bottom: 8px;
+}
+.inputLebel{
+    margin-top:5px;font-weight: bold; font-family: sans-serif;
+}
+.inputStyle{
+    font-size:0.9rem;height:35px;
+}
+.radioStyle{
+    font-size:0.4rem;
+}
+.radio-toggle input[type="radio"] {
+    display: none;
+}
+
+.radio-toggle label{
+    display: inline-block;
+    border-color: #257dd4;
+    background-color: rgb(255, 255, 255);
+    color: #000;
+    padding: 4.5px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom:0px;
+    margin-top:4px;
+}
+
+.radio-toggle label:hover{
+    border-color: #3089e3;
+    background-color: #3089e3;
+    color: #fff;
+}
+
+.radio-toggle input[type="radio"]:checked+label{
+    color: #fff;
+    background-color: #257dd4;
+    border-color: #257dd4;
+}
+
+.cancel-btn{
+    padding:6px 20px
+}
+.save-btn{
+    padding: 6px 20px;
+    background-color:  rgb(0, 15, 60) !important;
+}
